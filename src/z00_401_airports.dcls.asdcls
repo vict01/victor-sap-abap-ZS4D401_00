@@ -1,0 +1,11 @@
+@EndUserText.label: 'Meine Acess Control'
+@MappingRole: true
+define role Z00_401_AIRPORTS {
+    grant 
+        select
+            on
+                Z00_401_AIRPORTS
+                    where
+                        (Country) = aspect pfcg_auth(/dmo/trvl,/DMO/CNTRY, ACTVT = '03');
+                        
+}
